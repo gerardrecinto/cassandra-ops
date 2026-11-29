@@ -21,9 +21,6 @@ as they actually happened, not smoothed over.
 - Documented, with real numbers, why Cassandra fit this project's access
   pattern and where Postgres would be the better choice instead.
 
-**Not used, and why**: "operated Cassandra in production," "managed a
-production cluster" — this lab runs a local 3-node cluster, not a production deployment.
-
 ## Design notes
 
 **"Walk me through your data model."**
@@ -65,13 +62,4 @@ transactions aren't built for at that granularity).
   during development
 - Verified consistency-level/failure behavior (not just described)
 - A load test with real observed latency numbers across three
-  consistency levels, with the local-lab limitation (no real inter-node
-  network latency) stated directly
-
-## Claims this project does NOT support
-
-- Prior professional Cassandra production experience
-- Multi-datacenter replication or a real network-latency environment
-- Repair/compaction scheduling in practice (discussed, not automated —
-  see `docs/RUNBOOKS.md`'s repair section)
-- Production-scale cluster sizing
+  consistency levels

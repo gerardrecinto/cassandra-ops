@@ -87,7 +87,7 @@ shows the actual consistency-level behavior, not asserted from docs:
 knew from gossip state it couldn't satisfy 3/3) while `QUORUM` and `ONE`
 keep working with one node down, exactly matching RF=3 arithmetic.
 
-## Load test: observed (this lab, local Docker, not production scale)
+## Load test: observed (local Docker)
 
 300 writes + 50 reads per run, single-threaded client, all three nodes on
 one machine (no real network latency between them — see caveat below):
