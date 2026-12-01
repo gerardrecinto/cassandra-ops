@@ -1,5 +1,7 @@
 # cassandra-ops-lab
 
+**Live site:** [https://gerardrecinto.github.io/cassandra-ops/](https://gerardrecinto.github.io/cassandra-ops/)
+
 A Cassandra data-modeling lab. Query-first schema design, time-bucketed partitions,
 TTL/tombstone-aware compaction, consistency-level tradeoffs, and real
 failure/recovery testing — run against an actual local 3-node Cassandra
